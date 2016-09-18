@@ -187,7 +187,7 @@ Crazyhouse 1909    121.8    3822    3040      10    6872   2228 (01-Jul-2001)
 Suicide    1133    281.2       3      25       0      28
 Atomic     1392    222.2      10      29       0      39
 
-Email      : carsonday@gmail.com
+Email      : XXXXXXXXXXXX
 
 Total time online: XXXXX
 % of life online:  XX.X (since Mon Feb 12, 18:50 EST 1996)
